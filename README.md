@@ -901,3 +901,7 @@ This project is distributed under the **MIT License**. See the [`LICENSE`](LICEN
 Built with the Python open-source ecosystem, including Streamlit, scikit-learn, pandas, NumPy, Plotly and joblib.
 
 If you use, modify or extend this project, follow the MIT License and the licences and notices of the third-party libraries and datasets you use.
+
+## Project creator
+
+Created by [Jay Sharma](https://github.com/JAY0001-gla).
